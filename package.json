@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "@google/genai": "^1.26.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "html2canvas": "^1.4.1",
+    "node-fetch": "^3.3.2",
+    "openai": "^6.6.0"
+  },
+  "name": "project-bolt-sb1-tsparcb7",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
